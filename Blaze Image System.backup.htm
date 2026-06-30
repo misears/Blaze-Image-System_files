@@ -1,0 +1,1752 @@
+<html lang=en>
+
+<head>
+<meta name=viewport content="width=device-width, initial-scale=1.0">
+<meta http-equiv=Content-Type content="text/html; charset=windows-1252">
+<meta name=Generator content="Microsoft Word 15 (filtered)">
+<title>Blaze Imaging System</title>
+<style>
+<!--
+ /* Font Definitions */
+ @font-face
+	{font-family:Wingdings;
+	panose-1:5 0 0 0 0 0 0 0 0 0;}
+@font-face
+	{font-family:"Cambria Math";
+	panose-1:2 4 5 3 5 4 6 3 2 4;}
+@font-face
+	{font-family:Aptos;}
+@font-face
+	{font-family:"Aptos Display";}
+ /* Style Definitions */
+ p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{margin-top:0in;
+	margin-right:0in;
+	margin-bottom:8.0pt;
+	margin-left:0in;
+	line-height:115%;
+	font-size:12.0pt;
+	font-family:"Aptos",sans-serif;}
+p.MsoNoSpacing, li.MsoNoSpacing, div.MsoNoSpacing
+	{mso-style-link:"No Spacing Char";
+	margin:0in;
+	font-size:11.0pt;
+	font-family:"Aptos",sans-serif;}
+span.NoSpacingChar
+	{mso-style-name:"No Spacing Char";
+	mso-style-link:"No Spacing";
+	font-family:"Times New Roman",serif;}
+.MsoChpDefault
+	{font-size:12.0pt;
+	font-family:"Aptos",sans-serif;}
+.MsoPapDefault
+	{margin-bottom:8.0pt;
+	line-height:115%;}
+@page WordSection1
+	{size:8.5in 11.0in;
+	margin:1.0in 1.0in 1.0in 1.0in;}
+div.WordSection1
+	{page:WordSection1;}
+body
+	{word-wrap:break-word;}
+ /* List Definitions */
+ ol
+	{margin-bottom:0in;}
+ul
+	{margin-bottom:0in;}
+-->
+</style>
+
+</head>
+
+<body lang=EN-US>
+
+<div class=WordSection1>
+
+<p class=MsoNoSpacing align=center style='margin-top:77.0pt;margin-right:0in;
+margin-bottom:12.0pt;margin-left:0in;text-align:center'><span style='color:
+#156082'><img width=149 height=79 id="Picture 144"
+src="Blaze%20Image%20System_files/image001.png"></span></p>
+
+<div style='border-top:solid #156082 1.0pt;border-left:none;border-bottom:solid #156082 1.0pt;
+border-right:none;padding:6.0pt 0in 6.0pt 0in'>
+
+<p class=MsoNoSpacing align=center style='margin-bottom:12.0pt;text-align:center;
+border:none;padding:0in'><span style='font-size:36.0pt;font-family:"Aptos Display",sans-serif;
+color:#156082;text-transform:uppercase'>Blaze Imaging System</span></p>
+
+</div>
+
+<p class=MsoNoSpacing align=center style='text-align:center'><span
+style='font-size:14.0pt;color:#156082'>Creation Tutorial Version 0.1</span></p>
+
+<p class=MsoNoSpacing align=center style='margin-top:24.0pt;text-align:center'><span
+style='position:absolute;z-index:251659264;left:0px;margin-left:0px;margin-top:
+0px;width:768px;height:62px'><img width="100%"
+src="Blaze%20Image%20System_files/image002.png"
+alt="JANUARY 4, 2026&#13;&#10;BLAZEMEKANIX&#13;&#10;mi.sears@comcast.net&#13;&#10;"></span><span
+style='color:#156082'><img width=80 height=50 id="Picture 147"
+src="Blaze%20Image%20System_files/image003.png"></span></p>
+
+<b><span style='font-size:18.0pt;line-height:115%;font-family:"Times New Roman",serif'><br
+clear=all style='page-break-before:always'>
+</span></b>
+
+<p class=MsoNormal><b><span style='font-size:18.0pt;line-height:115%;
+font-family:"Times New Roman",serif'>&nbsp;</span></b></p>
+
+<p class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>Below
+is a <b>single document</b> you could hand to a smart 14&#8209;year&#8209;old
+so they can build <b>Blaze Image System</b> from scratch on Windows.</span></p>
+
+<p class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>Blaze
+uses <b>ComfyUI</b> (a powerful visual AI engine for Stable Diffusion) as the
+backend, with <b>SDXL models</b> configured using the standard folder structure
+for checkpoints, VAE, and CLIP, and adds a <b>PySide6 desktop app</b> for job
+management, safety, and crash&#8209;resilient workflows.</span></p>
+
+<p class=MsoNormal style='line-height:normal'><b><span style='font-size:18.0pt;
+font-family:"Times New Roman",serif'>Table of contents</span></b></p>
+
+<ol start=1 type=1>
+ <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>Setting
+     up your computer for Blaze Image System</span></li>
+ <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>What
+     Blaze is and why we designed it this way</span></li>
+ <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>Step&#8209;by&#8209;step
+     build guide (with all code grouped together)</span></li>
+ <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>Creating
+     a Windows installer for Blaze</span></li>
+ <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>References
+     and useful links</span></li>
+</ol>
+
+<p class=MsoNormal style='line-height:normal'><b><span style='font-size:18.0pt;
+font-family:"Times New Roman",serif'>1. Setting up your computer for Blaze
+Image System</span></b></p>
+
+<p class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>This
+section assumes you have <b>only Windows</b> installed and nothing else.</span></p>
+
+<p class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>You’ll
+install:</span></p>
+
+<ul type=disc>
+ <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>Python</span></li>
+ <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>Visual
+     Studio Code</span></li>
+ <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>Git
+     (optional)</span></li>
+ <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>ComfyUI
+     (image engine)</span></li>
+ <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>SDXL
+     models</span></li>
+ <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>Inno
+     Setup</span></li>
+ <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>Then
+     you’ll add the Blaze code on top.</span></li>
+</ul>
+
+<p class=MsoNormal style='line-height:normal'><b><span style='font-size:13.5pt;
+font-family:"Times New Roman",serif'>1.1 Programs you need (overview)</span></b></p>
+
+<table class=MsoNormalTable border=0 cellpadding=0>
+ <thead>
+  <tr>
+   <td style='padding:.75pt .75pt .75pt .75pt'>
+   <p class=MsoNormal align=center style='margin-bottom:0in;text-align:center;
+   line-height:normal'><b><span style='font-family:"Times New Roman",serif'>Program</span></b></p>
+   </td>
+   <td style='padding:.75pt .75pt .75pt .75pt'>
+   <p class=MsoNormal align=center style='margin-bottom:0in;text-align:center;
+   line-height:normal'><b><span style='font-family:"Times New Roman",serif'>What
+   it’s for</span></b></p>
+   </td>
+   <td style='padding:.75pt .75pt .75pt .75pt'>
+   <p class=MsoNormal align=center style='margin-bottom:0in;text-align:center;
+   line-height:normal'><b><span style='font-family:"Times New Roman",serif'>Download
+   link</span></b></p>
+   </td>
+  </tr>
+ </thead>
+ <tr>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><b><span
+  style='font-family:"Times New Roman",serif'>Python 3.10+</span></b></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-family:"Times New Roman",serif'>Runs Blaze (it’s written in
+  Python)</span></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-family:"Times New Roman",serif'>https://www.python.org/downloads/windows/</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><b><span
+  style='font-family:"Times New Roman",serif'>Visual Studio Code</span></b></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-family:"Times New Roman",serif'>Where you edit and run Blaze’s
+  code</span></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-family:"Times New Roman",serif'>https://code.visualstudio.com/</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><b><span
+  style='font-family:"Times New Roman",serif'>Git</span></b><span
+  style='font-family:"Times New Roman",serif'> (optional)</span></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-family:"Times New Roman",serif'>Helps download and manage ComfyUI
+  code</span></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-family:"Times New Roman",serif'>https://git-scm.com/download/win</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><b><span
+  style='font-family:"Times New Roman",serif'>ComfyUI</span></b></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-family:"Times New Roman",serif'>The AI engine that generates SDXL
+  images</span></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-family:"Times New Roman",serif'>https://github.com/comfyanonymous/ComfyUI</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><b><span
+  style='font-family:"Times New Roman",serif'>Inno Setup</span></b></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-family:"Times New Roman",serif'>Creates a single installer EXE
+  for Blaze</span></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-family:"Times New Roman",serif'>https://jrsoftware.org/isinfo.php</span></p>
+  </td>
+ </tr>
+</table>
+
+<p class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>You’ll
+also use SDXL model files placed in ComfyUI’s </span><span style='font-size:
+10.0pt;font-family:"Courier New"'>models</span><span style='font-family:"Times New Roman",serif'>
+folders, and Python packages installed via </span><span style='font-size:10.0pt;
+font-family:"Courier New"'>pip</span><span style='font-family:"Times New Roman",serif'>.</span></p>
+
+<p class=MsoNormal style='line-height:normal'><b><span style='font-size:13.5pt;
+font-family:"Times New Roman",serif'>1.2 Install Python</span></b></p>
+
+<ol start=1 type=1>
+ <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>Open
+     your web browser.</span></li>
+ <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>Go
+     to: https://www.python.org/downloads/windows/</span></li>
+ <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>Click
+     the latest <b>Python 3.x</b> for Windows.</span></li>
+ <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>Run
+     the installer:</span></li>
+ <ul type=circle>
+  <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>On
+      the first screen, <b>check</b>: <b>“Add Python 3.x to PATH”</b> (very
+      important).</span></li>
+  <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>Click
+      <b>Install Now</b> and wait.</span></li>
+ </ul>
+ <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>When
+     done:</span></li>
+ <ul type=circle>
+  <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>Open
+      <b>Start Menu &#8594; type </b></span><span style='font-size:10.0pt;
+      font-family:"Courier New"'>cmd</span><b><span style='font-family:"Times New Roman",serif'>
+      &#8594; Enter</span></b><span style='font-family:"Times New Roman",serif'>.</span></li>
+  <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>In
+      the black window, type:</span></li>
+ </ul>
+</ol>
+
+<p class=MsoNormal style='margin-left:1.0in;line-height:normal'><span
+style='font-family:"Times New Roman",serif'>bat</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:0in;margin-bottom:0in;
+margin-left:1.0in;line-height:normal'><span style='font-size:10.0pt;font-family:
+"Courier New"'>python --version</span></p>
+
+<ol start=5 type=1>
+ <ul type=circle>
+  <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>If
+      you see something like </span><span style='font-size:10.0pt;font-family:
+      "Courier New"'>Python 3.11.x</span><span style='font-family:"Times New Roman",serif'>,
+      you’re good.</span></li>
+ </ul>
+</ol>
+
+<p class=MsoNormal style='line-height:normal'><b><span style='font-size:13.5pt;
+font-family:"Times New Roman",serif'>1.3 Install Visual Studio Code</span></b></p>
+
+<ol start=1 type=1>
+ <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>Go
+     to: https://code.visualstudio.com/</span></li>
+ <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>Click
+     <b>Download for Windows</b>.</span></li>
+ <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>Run
+     the installer:</span></li>
+ <ul type=circle>
+  <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>Accept
+      the license.</span></li>
+  <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>Choose
+      <b>“Add to PATH”</b> if offered.</span></li>
+  <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>Allow
+      desktop shortcut if you want.</span></li>
+ </ul>
+ <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>When
+     done, open <b>Visual Studio Code</b>.</span></li>
+</ol>
+
+<p class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>VS
+Code works well with PySide6 and Python.</span></p>
+
+<p class=MsoNormal style='line-height:normal'><b><span style='font-size:13.5pt;
+font-family:"Times New Roman",serif'>1.4 Install Git (optional but helpful)</span></b></p>
+
+<ol start=1 type=1>
+ <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>Go
+     to: https://git-scm.com/download/win</span></li>
+ <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>Download
+     the recommended 64&#8209;bit installer.</span></li>
+ <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>Run
+     and accept defaults.</span></li>
+</ol>
+
+<p class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>Git
+will make downloading ComfyUI easier but isn’t strictly required (you can also
+download a ZIP from GitHub).</span></p>
+
+<p class=MsoNormal style='line-height:normal'><b><span style='font-size:13.5pt;
+font-family:"Times New Roman",serif'>1.5 Install ComfyUI (the AI engine)</span></b></p>
+
+<p class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>ComfyUI
+is a powerful visual AI engine that lets you design Stable Diffusion workflows
+using graphs and nodes. It supports SDXL models and has example workflows you
+can use as a starting pointGithub+1.</span></p>
+
+<ol start=1 type=1>
+ <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>Go
+     to the ComfyUI GitHub page: https://github.com/comfyanonymous/ComfyUI</span></li>
+ <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>Scroll
+     down to find <b>“Windows Portable Package”</b> or <b>“Desktop Application”</b>
+     (the easiest way on Windows).</span></li>
+ <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>Download
+     the <b>Windows</b> package.</span></li>
+ <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>When
+     it finishes:</span></li>
+ <ul type=circle>
+  <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>Create
+      a folder: </span><span style='font-size:10.0pt;font-family:"Courier New"'>C:\BlazeImageSystem\ComfyUI\</span></li>
+  <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>Extract
+      the ComfyUI ZIP into that folder.</span></li>
+ </ul>
+</ol>
+
+<p class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>You
+should end up with something like:</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-family:"Times New Roman",serif'>Code</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>C:\BlazeImageSystem\ComfyUI\</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>  &#9500;&#9472;&#9472;
+ComfyUI.exe  (or a start script)</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>  &#9500;&#9472;&#9472;
+main.py</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>  &#9500;&#9472;&#9472;
+models\</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>  &#9500;&#9472;&#9472;
+input\</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>  &#9500;&#9472;&#9472;
+output\</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>  &#9492;&#9472;&#9472; ...</span></p>
+
+<p class=MsoNormal style='line-height:normal'><b><span style='font-size:13.5pt;
+font-family:"Times New Roman",serif'>1.6 Install SDXL models into ComfyUI</span></b></p>
+
+<p class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>To
+use SDXL, ComfyUI needs the <b>SDXL base model</b>, <b>VAE</b>, and <b>CLIP
+text encoders</b>, placed in the right folders.</span></p>
+
+<p class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>A
+good SDXL setup usually includes:</span></p>
+
+<ul type=disc>
+ <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>SDXL
+     base checkpoint</span></li>
+ <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>SDXL
+     refiner checkpoint</span></li>
+ <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>SDXL
+     VAE</span></li>
+ <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>CLIP
+     encoders</span></li>
+</ul>
+
+<p class=MsoNormal style='line-height:normal'><b><span style='font-family:"Times New Roman",serif'>General
+folder structure for ComfyUI SDXL models</span></b><span style='font-family:
+"Times New Roman",serif'>:</span></p>
+
+<ul type=disc>
+ <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>Base
+     model checkpoint &#8594; </span><span style='font-size:10.0pt;font-family:
+     "Courier New"'>ComfyUI\models\checkpoints\</span></li>
+ <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>Refiner
+     (if used) &#8594; </span><span style='font-size:10.0pt;font-family:"Courier New"'>ComfyUI\models\checkpoints\</span></li>
+ <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>VAE
+     &#8594; </span><span style='font-size:10.0pt;font-family:"Courier New"'>ComfyUI\models\vae\</span></li>
+ <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>CLIP
+     encoders &#8594; </span><span style='font-size:10.0pt;font-family:"Courier New"'>ComfyUI\models\clip\</span></li>
+</ul>
+
+<ol start=1 type=1>
+ <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>Follow
+     an SDXL in ComfyUI guide like this one:
+     https://www.promptzone.com/jaroslav/how-to-install-and-run-sdxl-models-in-comfyui-a-complete-guide-2nk2</span></li>
+ <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>Download
+     SDXL base, refiner, VAE, and CLIP per that guide.</span></li>
+ <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>Place
+     them into the correct folders:</span></li>
+ <ul type=circle>
+  <li class=MsoNormal style='line-height:normal'><span style='font-size:10.0pt;
+      font-family:"Courier New"'>C:\BlazeImageSystem\ComfyUI\models\checkpoints\</span></li>
+  <li class=MsoNormal style='line-height:normal'><span style='font-size:10.0pt;
+      font-family:"Courier New"'>C:\BlazeImageSystem\ComfyUI\models\vae\</span></li>
+  <li class=MsoNormal style='line-height:normal'><span style='font-size:10.0pt;
+      font-family:"Courier New"'>C:\BlazeImageSystem\ComfyUI\models\clip\</span></li>
+ </ul>
+</ol>
+
+<p class=MsoNormal style='line-height:normal'><b><span style='font-size:13.5pt;
+font-family:"Times New Roman",serif'>1.7 Create the Blaze project folder</span></b></p>
+
+<p class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>This
+is where <b>your code</b> (the Blaze app) will live.</span></p>
+
+<ol start=1 type=1>
+ <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>Create:</span></li>
+</ol>
+
+<p class=MsoNormal style='margin-left:.5in;line-height:normal'><span
+style='font-family:"Times New Roman",serif'>Code</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:0in;margin-bottom:0in;
+margin-left:.5in;line-height:normal'><span style='font-size:10.0pt;font-family:
+"Courier New"'>C:\BlazeImageSystem\BlazeApp\</span></p>
+
+<ol start=2 type=1>
+ <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>We
+     will write all Blaze code inside this folder using Visual Studio Code.</span></li>
+</ol>
+
+<span style='font-size:12.0pt;line-height:115%;font-family:"Times New Roman",serif'><br
+clear=all style='page-break-before:always'>
+</span>
+
+<p class=MsoNormal><span style='font-family:"Times New Roman",serif'>&nbsp;</span></p>
+
+<p class=MsoNormal style='line-height:normal'><b><span style='font-size:18.0pt;
+font-family:"Times New Roman",serif'>2. What Blaze Image System is and why we
+designed it this way</span></b></p>
+
+<p class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>This
+section explains Blaze in simple language so you understand <b>why</b> you’re
+doing each step.</span></p>
+
+<p class=MsoNormal style='line-height:normal'><b><span style='font-size:13.5pt;
+font-family:"Times New Roman",serif'>2.1 What is Blaze Image System?</span></b></p>
+
+<p class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>Blaze
+Image System is:</span></p>
+
+<ul type=disc>
+ <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>A
+     <b>desktop control panel</b> for SDXL image generation.</span></li>
+ <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>Built
+     in <b>Python</b> with a <b>PySide6</b> GUI.</span></li>
+ <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>Using
+     <b>ComfyUI</b> as the backend AI engine.</span></li>
+ <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>Adding:</span></li>
+ <ul type=circle>
+  <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>A
+      <b>job queue</b> (so you can schedule multiple renders).</span></li>
+  <li class=MsoNormal style='line-height:normal'><b><span style='font-family:
+      "Times New Roman",serif'>Crash&#8209;resilient job tracking</span></b><span
+      style='font-family:"Times New Roman",serif'> (so you know what was
+      running if something crashes).</span></li>
+  <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>A
+      <b>preview panel</b> (see images as they’re created).</span></li>
+  <li class=MsoNormal style='line-height:normal'><b><span style='font-family:
+      "Times New Roman",serif'>Safe folders</span></b><span style='font-family:
+      "Times New Roman",serif'> for outputs (organized, easy to find).</span></li>
+  <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>A
+      base to add:</span></li>
+  <ul type=square>
+   <li class=MsoNormal style='line-height:normal'><span style='font-family:
+       "Times New Roman",serif'>GPU routing,</span></li>
+   <li class=MsoNormal style='line-height:normal'><span style='font-family:
+       "Times New Roman",serif'>Face&#8209;aware presets,</span></li>
+   <li class=MsoNormal style='line-height:normal'><span style='font-family:
+       "Times New Roman",serif'>Before/after comparisons.</span></li>
+  </ul>
+ </ul>
+</ul>
+
+<p class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>Blaze
+doesn’t replace ComfyUI; it <b>sits on top</b> and helps you manage jobs.</span></p>
+
+<p class=MsoNormal style='line-height:normal'><b><span style='font-size:13.5pt;
+font-family:"Times New Roman",serif'>2.2 Why use ComfyUI as the backend?</span></b></p>
+
+<ul type=disc>
+ <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>ComfyUI
+     is described as “the most powerful and modular diffusion model GUI, API
+     and backend with a graph/nodes interface,” and is widely used for complex
+     Stable Diffusion workflows.</span></li>
+ <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>It
+     supports SDXL and complex pipelines (ControlNet, LoRA, etc.).</span></li>
+ <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>It’s
+     cross&#8209;platform and has good existing examples and documentation.</span></li>
+</ul>
+
+<p class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>Instead
+of re&#8209;creating SDXL from scratch, Blaze <b>reuses ComfyUI</b> and focuses
+on:</span></p>
+
+<ul type=disc>
+ <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>Job
+     management</span></li>
+ <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>Safety</span></li>
+ <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>Recovery</span></li>
+ <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>Organization</span></li>
+</ul>
+
+<p class=MsoNormal style='line-height:normal'><b><span style='font-size:13.5pt;
+font-family:"Times New Roman",serif'>2.3 Why keep Blaze data in </span></b><b><span
+style='font-size:10.0pt;font-family:"Courier New"'>%APPDATA%\BlazeImageSystem\</span></b><b><span
+style='font-size:13.5pt;font-family:"Times New Roman",serif'>?</span></b></p>
+
+<ul type=disc>
+ <li class=MsoNormal style='line-height:normal'><span style='font-size:10.0pt;
+     font-family:"Courier New"'>%APPDATA%</span><span style='font-family:"Times New Roman",serif'>
+     is the standard place for app data on Windows.</span></li>
+ <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>This
+     keeps your </span><span style='font-size:10.0pt;font-family:"Courier New"'>C:\BlazeImageSystem\BlazeApp\</span><span
+     style='font-family:"Times New Roman",serif'> folder clean.</span></li>
+ <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>It
+     makes backup and uninstall easy (you can just delete that folder if
+     needed).</span></li>
+</ul>
+
+<p class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>We’ll
+use:</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-family:"Times New Roman",serif'>Code</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>%APPDATA%\BlazeImageSystem\</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>  &#9500;&#9472;&#9472;
+jobs\</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>  &#9500;&#9472;&#9472;
+logs\</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>  &#9500;&#9472;&#9472;
+config\</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>  &#9492;&#9472;&#9472;
+previews\</span></p>
+
+<p class=MsoNormal style='line-height:normal'><b><span style='font-size:13.5pt;
+font-family:"Times New Roman",serif'>2.4 Why PySide6 for the Blaze UI?</span></b></p>
+
+<ul type=disc>
+ <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>PySide6
+     is a Python binding for Qt and supports modern GUI features.</span></li>
+ <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>It
+     runs on Windows and works well in Visual Studio Code.</span></li>
+ <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>It
+     lets Blaze have:</span></li>
+ <ul type=circle>
+  <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>Buttons,</span></li>
+  <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>Text
+      fields,</span></li>
+  <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>Job
+      tables,</span></li>
+  <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>Status
+      bars,</span></li>
+  <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>And
+      a preview image area.</span></li>
+ </ul>
+</ul>
+
+<p class=MsoNormal style='line-height:normal'><b><span style='font-size:13.5pt;
+font-family:"Times New Roman",serif'>2.5 Why an installer for Blaze?</span></b></p>
+
+<ul type=disc>
+ <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>So
+     anyone can:</span></li>
+ <ul type=circle>
+  <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>Download
+      one </span><span style='font-size:10.0pt;font-family:"Courier New"'>BlazeInstaller.exe</span><span
+      style='font-family:"Times New Roman",serif'>,</span></li>
+  <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>Click
+      through a wizard,</span></li>
+  <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>End
+      up with Blaze and ComfyUI configured.</span></li>
+ </ul>
+ <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>Inno
+     Setup is a mature tool for building installers on Windows and is widely
+     used in production software.</span></li>
+</ul>
+
+<b><span style='font-size:18.0pt;line-height:115%;font-family:"Times New Roman",serif'><br
+clear=all style='page-break-before:always'>
+</span></b>
+
+<p class=MsoNormal><b><span style='font-size:18.0pt;line-height:115%;
+font-family:"Times New Roman",serif'>&nbsp;</span></b></p>
+
+<p class=MsoNormal style='line-height:normal'><b><span style='font-size:18.0pt;
+font-family:"Times New Roman",serif'>3. Step&#8209;by&#8209;step build guide
+(with all code grouped together)</span></b></p>
+
+<p class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>Now
+we’ll:</span></p>
+
+<ol start=1 type=1>
+ <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>Open
+     the Blaze project in Visual Studio Code.</span></li>
+ <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>Install
+     the required Python packages.</span></li>
+ <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>Run
+     a setup script to create folders in </span><span style='font-size:10.0pt;
+     font-family:"Courier New"'>%APPDATA%</span><span style='font-family:"Times New Roman",serif'>.</span></li>
+ <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>Create
+     Blaze’s code files (all code is here, grouped).</span></li>
+ <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>Run
+     Blaze for the first time.</span></li>
+</ol>
+
+<p class=MsoNormal style='line-height:normal'><b><span style='font-size:13.5pt;
+font-family:"Times New Roman",serif'>3.1 Open Blaze project in Visual Studio
+Code</span></b></p>
+
+<ol start=1 type=1>
+ <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>Open
+     <b>Visual Studio Code</b>.</span></li>
+ <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>Click
+     <b>File &#8594; Open Folder…</b>.</span></li>
+ <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>Navigate
+     to: </span><span style='font-size:10.0pt;font-family:"Courier New"'>C:\BlazeImageSystem\BlazeApp\</span><span
+     style='font-family:"Times New Roman",serif'> and select it.</span></li>
+ <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>In
+     VS Code, open <b>View &#8594; Terminal</b> to see the terminal at the
+     bottom.</span></li>
+</ol>
+
+<p class=MsoNormal style='line-height:normal'><b><span style='font-size:13.5pt;
+font-family:"Times New Roman",serif'>3.2 Install Python packages for Blaze</span></b></p>
+
+<p class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>In
+the VS Code terminal:</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-family:"Times New Roman",serif'>bat</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>python -m pip install
+--upgrade pip</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>python -m pip install
+pyside6 requests</span></p>
+
+<ul type=disc>
+ <li class=MsoNormal style='line-height:normal'><span style='font-size:10.0pt;
+     font-family:"Courier New"'>pyside6</span><span style='font-family:"Times New Roman",serif'>
+     &#8594; GUI toolkit (Qt).</span></li>
+ <li class=MsoNormal style='line-height:normal'><span style='font-size:10.0pt;
+     font-family:"Courier New"'>requests</span><span style='font-family:"Times New Roman",serif'>
+     &#8594; To talk to ComfyUI’s HTTP API later if needed.</span></li>
+</ul>
+
+<p class=MsoNormal style='line-height:normal'><b><span style='font-size:13.5pt;
+font-family:"Times New Roman",serif'>3.3 Run the Blaze setup script (AppData
+folders)</span></b></p>
+
+<p class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>Create
+a batch file that prepares </span><span style='font-size:10.0pt;font-family:
+"Courier New"'>%APPDATA%\BlazeImageSystem\</span><span style='font-family:"Times New Roman",serif'>.</span></p>
+
+<ol start=1 type=1>
+ <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>In
+     VS Code, click <b>File &#8594; New File</b>.</span></li>
+ <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>Save
+     as:</span></li>
+</ol>
+
+<p class=MsoNormal style='margin-left:.5in;line-height:normal'><span
+style='font-family:"Times New Roman",serif'>Code</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:0in;margin-bottom:0in;
+margin-left:.5in;line-height:normal'><span style='font-size:10.0pt;font-family:
+"Courier New"'>C:\BlazeImageSystem\BlazeApp\install_blaze.bat</span></p>
+
+<ol start=3 type=1>
+ <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>Paste
+     this:</span></li>
+</ol>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-family:"Times New Roman",serif'>bat</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>@echo off</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>setlocal</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>&nbsp;</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>echo === Blaze Image System
+- Data Setup ===</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>&nbsp;</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>python --version &gt;nul
+2&gt;&amp;1</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>if errorlevel 1 (</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>    echo Python not found.
+Install it from https://www.python.org/downloads/windows/</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>    pause</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>    exit /b</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>)</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>&nbsp;</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>set
+BLAZE=%APPDATA%\BlazeImageSystem</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>&nbsp;</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>echo Creating directories...</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>mkdir
+&quot;%BLAZE%\jobs&quot; &quot;%BLAZE%\logs&quot; &quot;%BLAZE%\config&quot;
+&quot;%BLAZE%\previews&quot; 2&gt;nul</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>&nbsp;</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>echo Creating default
+config...</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>if not exist
+&quot;%BLAZE%\config\blaze_config.json&quot; (</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>    &gt;
+&quot;%BLAZE%\config\blaze_config.json&quot; echo {</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>   
+&gt;&gt;&quot;%BLAZE%\config\blaze_config.json&quot; echo  
+&quot;comfyui_path&quot;: &quot;C:\\BlazeImageSystem\\ComfyUI&quot;,</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>   
+&gt;&gt;&quot;%BLAZE%\config\blaze_config.json&quot; echo  
+&quot;default_sampler&quot;: &quot;euler&quot;,</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>   
+&gt;&gt;&quot;%BLAZE%\config\blaze_config.json&quot; echo  
+&quot;default_steps&quot;: 20</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>   
+&gt;&gt;&quot;%BLAZE%\config\blaze_config.json&quot; echo }</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>)</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>&nbsp;</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>echo Done. Blaze data root
+is at: %BLAZE%</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>pause</span></p>
+
+<ol start=4 type=1>
+ <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>In
+     File Explorer, double&#8209;click </span><span style='font-size:10.0pt;
+     font-family:"Courier New"'>install_blaze.bat</span><span style='font-family:
+     "Times New Roman",serif'> to run it once.</span></li>
+</ol>
+
+<p class=MsoNormal style='line-height:normal'><b><span style='font-size:13.5pt;
+font-family:"Times New Roman",serif'>3.4 Create all Blaze code files</span></b></p>
+
+<p class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>All
+code is listed in this section so you don’t have to scroll around to find
+pieces.</span></p>
+
+<p class=MsoNormal style='line-height:normal'><b><span style='font-family:"Times New Roman",serif'>3.4.1
+</span></b><b><span style='font-size:10.0pt;font-family:"Courier New"'>blaze_config.py</span></b></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-family:"Times New Roman",serif'>python</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>import json</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>import os</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>from pathlib import Path</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>&nbsp;</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>BLAZE_ROOT = Path(os.environ[&quot;APPDATA&quot;])
+/ &quot;BlazeImageSystem&quot;</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>CONFIG_FILE = BLAZE_ROOT /
+&quot;config&quot; / &quot;blaze_config.json&quot;</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>&nbsp;</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>def load_config():</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>    return
+json.loads(CONFIG_FILE.read_text(encoding=&quot;utf-8&quot;))</span></p>
+
+<p class=MsoNormal style='line-height:normal'><b><span style='font-family:"Times New Roman",serif'>3.4.2
+</span></b><b><span style='font-size:10.0pt;font-family:"Courier New"'>job_store.py</span></b></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-family:"Times New Roman",serif'>python</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>import json</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>import os</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>from pathlib import Path</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>from datetime import
+datetime</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>&nbsp;</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>BLAZE_ROOT =
+Path(os.environ[&quot;APPDATA&quot;]) / &quot;BlazeImageSystem&quot;</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>JOBS_DIR = BLAZE_ROOT /
+&quot;jobs&quot;</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>LOGS_DIR = BLAZE_ROOT /
+&quot;logs&quot;</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>&nbsp;</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>def create_job(prompt: str,
+negative: str):</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>    job_id =
+datetime.now().strftime(&quot;%Y%m%d_%H%M%S&quot;)</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>    job_file = JOBS_DIR /
+f&quot;job_{job_id}.json&quot;</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>    data = {</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>        &quot;id&quot;:
+job_id,</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>        &quot;prompt&quot;:
+prompt,</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>       
+&quot;negative&quot;: negative,</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>        &quot;status&quot;:
+&quot;queued&quot;,</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>       
+&quot;created_at&quot;: datetime.now().isoformat()</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>    }</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>   
+job_file.write_text(json.dumps(data, indent=2), encoding=&quot;utf-8&quot;)</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>    return data</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>&nbsp;</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>def load_jobs():</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>    jobs = []</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>    for f in
+sorted(JOBS_DIR.glob(&quot;job_*.json&quot;)):</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>        try:</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>           
+jobs.append(json.loads(f.read_text(encoding=&quot;utf-8&quot;)))</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>        except:</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>            continue</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>    return jobs</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>&nbsp;</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>def
+update_job_status(job_id: str, status: str):</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>    job_file = JOBS_DIR /
+f&quot;job_{job_id}.json&quot;</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>    if not
+job_file.exists():</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>        return</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>    data =
+json.loads(job_file.read_text(encoding=&quot;utf-8&quot;))</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>    data[&quot;status&quot;]
+= status</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>   
+job_file.write_text(json.dumps(data, indent=2), encoding=&quot;utf-8&quot;)</span></p>
+
+<p class=MsoNormal style='line-height:normal'><b><span style='font-family:"Times New Roman",serif'>3.4.3
+</span></b><b><span style='font-size:10.0pt;font-family:"Courier New"'>presence.py</span></b></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-family:"Times New Roman",serif'>python</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>from PySide6.QtWidgets
+import QLabel</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>&nbsp;</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>class
+PresenceIndicator(QLabel):</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>    COLORS = {</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>        &quot;IDLE&quot;:
+&quot;gray&quot;,</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>        &quot;BUSY&quot;:
+&quot;green&quot;,</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>        &quot;ERROR&quot;:
+&quot;red&quot;</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>    }</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>&nbsp;</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>    def set_presence(self,
+state: str):</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>       
+self.setText(f&quot;&#9679; {state}&quot;)</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>        color =
+self.COLORS.get(state, &quot;gray&quot;)</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>       
+self.setStyleSheet(f&quot;color: {color}; font-weight: bold;&quot;)</span></p>
+
+<p class=MsoNormal style='line-height:normal'><b><span style='font-family:"Times New Roman",serif'>3.4.4
+</span></b><b><span style='font-size:10.0pt;font-family:"Courier New"'>blaze_app.py</span></b><b><span
+style='font-family:"Times New Roman",serif'> (main Blaze UI)</span></b></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-family:"Times New Roman",serif'>python</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>import sys</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>import os</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>from pathlib import Path</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>&nbsp;</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>from PySide6.QtWidgets
+import (</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>    QApplication,
+QMainWindow, QLabel, QVBoxLayout, QWidget,</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>    QStatusBar, QPushButton,
+QLineEdit, QTextEdit, QTableWidget,</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>    QTableWidgetItem,
+QHeaderView</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>)</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>&nbsp;</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>from presence import
+PresenceIndicator</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>from blaze_config import
+load_config</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>from job_store import
+create_job, load_jobs, update_job_status</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>&nbsp;</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>BLAZE_ROOT =
+Path(os.environ[&quot;APPDATA&quot;]) / &quot;BlazeImageSystem&quot;</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>&nbsp;</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>class
+BlazeWindow(QMainWindow):</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>    def __init__(self):</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>        super().__init__()</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>       
+self.setWindowTitle(&quot;Blaze Image System&quot;)</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>&nbsp;</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>        self.config =
+load_config()</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>&nbsp;</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>        self.status =
+QStatusBar()</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>       
+self.setStatusBar(self.status)</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>&nbsp;</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>        self.presence =
+PresenceIndicator(&quot;&#9679; IDLE&quot;)</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>       
+self.status.addPermanentWidget(self.presence)</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>&nbsp;</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>        layout =
+QVBoxLayout()</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>&nbsp;</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>       
+layout.addWidget(QLabel(&quot;Prompt:&quot;))</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>        self.prompt_input =
+QTextEdit()</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>       
+layout.addWidget(self.prompt_input)</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>&nbsp;</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>       
+layout.addWidget(QLabel(&quot;Negative prompt:&quot;))</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>        self.negative_input
+= QTextEdit()</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>       
+layout.addWidget(self.negative_input)</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>&nbsp;</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>        self.queue_btn =
+QPushButton(&quot;Add to queue&quot;)</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>       
+self.queue_btn.clicked.connect(self.add_job)</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>       
+layout.addWidget(self.queue_btn)</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>&nbsp;</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>        self.refresh_btn =
+QPushButton(&quot;Refresh job list&quot;)</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>       
+self.refresh_btn.clicked.connect(self.load_jobs_into_table)</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>       
+layout.addWidget(self.refresh_btn)</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>&nbsp;</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>       
+layout.addWidget(QLabel(&quot;Job queue:&quot;))</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>        self.job_table =
+QTableWidget(0, 3)</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>       
+self.job_table.setHorizontalHeaderLabels([&quot;ID&quot;, &quot;Prompt (first
+40 chars)&quot;, &quot;Status&quot;])</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>       
+self.job_table.horizontalHeader().setSectionResizeMode(QHeaderView.Stretch)</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>       
+layout.addWidget(self.job_table)</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>&nbsp;</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>        self.info_label =
+QLabel(&quot;&quot;)</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>       
+layout.addWidget(self.info_label)</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>&nbsp;</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>        container =
+QWidget()</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>       
+container.setLayout(layout)</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>       
+self.setCentralWidget(container)</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>&nbsp;</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>       
+self.update_status(&quot;IDLE&quot;)</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>       
+self.load_jobs_into_table()</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>&nbsp;</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>    def update_status(self,
+state: str):</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>       
+self.presence.set_presence(state)</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>       
+self.status.showMessage(</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>            f&quot;State:
+{state} | Data: {BLAZE_ROOT} | ComfyUI: {self.config['comfyui_path']}&quot;</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>        )</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>&nbsp;</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>    def add_job(self):</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>        prompt =
+self.prompt_input.toPlainText().strip()</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>        negative =
+self.negative_input.toPlainText().strip()</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>        if not prompt:</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>           
+self.info_label.setText(&quot;Prompt cannot be empty.&quot;)</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>            return</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>        job =
+create_job(prompt, negative)</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>       
+self.info_label.setText(f&quot;Job {job['id']} created.&quot;)</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>       
+self.load_jobs_into_table()</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>&nbsp;</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>    def
+load_jobs_into_table(self):</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>        jobs = load_jobs()</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>       
+self.job_table.setRowCount(0)</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>        for j in jobs:</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>            r =
+self.job_table.rowCount()</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>           
+self.job_table.insertRow(r)</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>            self.job_table.setItem(r,
+0, QTableWidgetItem(j[&quot;id&quot;]))</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>            short_prompt =
+(j[&quot;prompt&quot;][:40] + &quot;...&quot;) if len(j[&quot;prompt&quot;])
+&gt; 40 else j[&quot;prompt&quot;]</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>           
+self.job_table.setItem(r, 1, QTableWidgetItem(short_prompt))</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>           
+self.job_table.setItem(r, 2, QTableWidgetItem(j[&quot;status&quot;]))</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>&nbsp;</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>if __name__ ==
+&quot;__main__&quot;:</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>    app =
+QApplication(sys.argv)</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>    win = BlazeWindow()</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>    win.resize(800, 600)</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>    win.show()</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>    sys.exit(app.exec())</span></p>
+
+<p class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>Right
+now, Blaze can:</span></p>
+
+<ul type=disc>
+ <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>Add
+     jobs to a queue (saved as JSON in </span><span style='font-size:10.0pt;
+     font-family:"Courier New"'>%APPDATA%\BlazeImageSystem\jobs\</span><span
+     style='font-family:"Times New Roman",serif'>).</span></li>
+ <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>Show
+     them in a table. Later, you can extend this to <b>actually send jobs to
+     ComfyUI</b> via its HTTP API and monitor outputs.</span></li>
+</ul>
+
+<p class=MsoNormal style='line-height:normal'><b><span style='font-size:13.5pt;
+font-family:"Times New Roman",serif'>3.5 Run Blaze Image System from VS Code</span></b></p>
+
+<ol start=1 type=1>
+ <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>In
+     VS Code, open </span><span style='font-size:10.0pt;font-family:"Courier New"'>blaze_app.py</span><span
+     style='font-family:"Times New Roman",serif'>.</span></li>
+ <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>Open
+     the terminal (View &#8594; Terminal).</span></li>
+ <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>Run:</span></li>
+</ol>
+
+<p class=MsoNormal style='margin-left:.5in;line-height:normal'><span
+style='font-family:"Times New Roman",serif'>bat</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:0in;margin-bottom:0in;
+margin-left:.5in;line-height:normal'><span style='font-size:10.0pt;font-family:
+"Courier New"'>python blaze_app.py</span></p>
+
+<ol start=4 type=1>
+ <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>You
+     should see the <b>Blaze Image System</b> window:</span></li>
+ <ul type=circle>
+  <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>Type
+      a prompt.</span></li>
+  <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>Click
+      <b>“Add to queue”</b>.</span></li>
+  <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>Click
+      <b>“Refresh job list”</b> to see it.</span></li>
+ </ul>
+</ol>
+
+<p class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>This
+confirms Blaze’s UI and job system works.</span></p>
+
+<b><span style='font-size:18.0pt;line-height:115%;font-family:"Times New Roman",serif'><br
+clear=all style='page-break-before:always'>
+</span></b>
+
+<p class=MsoNormal><b><span style='font-size:18.0pt;line-height:115%;
+font-family:"Times New Roman",serif'>&nbsp;</span></b></p>
+
+<p class=MsoNormal style='line-height:normal'><b><span style='font-size:18.0pt;
+font-family:"Times New Roman",serif'>4. Creating a Windows installer for Blaze</span></b></p>
+
+<p class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>Now
+you’ll:</span></p>
+
+<ol start=1 type=1>
+ <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>Turn
+     Blaze into a <b>standalone EXE</b> using PyInstaller.</span></li>
+ <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>Wrap
+     that EXE into an <b>Inno Setup installer</b>.</span></li>
+</ol>
+
+<p class=MsoNormal style='line-height:normal'><b><span style='font-size:13.5pt;
+font-family:"Times New Roman",serif'>4.1 Turn Blaze into an EXE (PyInstaller)</span></b></p>
+
+<p class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>In
+the VS Code terminal (inside </span><span style='font-size:10.0pt;font-family:
+"Courier New"'>C:\BlazeImageSystem\BlazeApp\</span><span style='font-family:
+"Times New Roman",serif'>):</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-family:"Times New Roman",serif'>bat</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>python -m pip install
+pyinstaller</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>pyinstaller --noconfirm
+--windowed --name BlazeImageSystem blaze_app.py</span></p>
+
+<p class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>After
+this, you’ll have:</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-family:"Times New Roman",serif'>Code</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>C:\BlazeImageSystem\BlazeApp\dist\BlazeImageSystem\BlazeImageSystem.exe</span></p>
+
+<p class=MsoNormal style='line-height:normal'><b><span style='font-size:13.5pt;
+font-family:"Times New Roman",serif'>4.2 Make an Inno Setup script for Blaze</span></b></p>
+
+<ol start=1 type=1>
+ <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>Open
+     <b>Inno Setup Compiler</b>.</span></li>
+ <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>File
+     &#8594; New Script &#8594; Empty script.</span></li>
+ <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>Save
+     as:</span></li>
+</ol>
+
+<p class=MsoNormal style='margin-left:.5in;line-height:normal'><span
+style='font-family:"Times New Roman",serif'>Code</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:0in;margin-bottom:0in;
+margin-left:.5in;line-height:normal'><span style='font-size:10.0pt;font-family:
+"Courier New"'>C:\BlazeImageSystem\BlazeApp\blaze_installer.iss</span></p>
+
+<ol start=4 type=1>
+ <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>Paste
+     this:</span></li>
+</ol>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-family:"Times New Roman",serif'>ini</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>[Setup]</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>AppName=Blaze Image System</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>AppVersion=1.0.0</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>DefaultDirName={localappdata}\BlazeImageSystem</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>DefaultGroupName=Blaze Image
+System</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>OutputBaseFilename=BlazeInstaller</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>Compression=lzma</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>SolidCompression=yes</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>PrivilegesRequired=lowest</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>WizardStyle=modern</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>&nbsp;</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>[Files]</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>Source:
+&quot;C:\BlazeImageSystem\BlazeApp\dist\BlazeImageSystem\BlazeImageSystem.exe&quot;;
+DestDir: &quot;{app}&quot;; Flags: ignoreversion</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>&nbsp;</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>[Icons]</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>Name: &quot;{group}\Blaze
+Image System&quot;; Filename: &quot;{app}\BlazeImageSystem.exe&quot;</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>Name:
+&quot;{commondesktop}\Blaze Image System&quot;; Filename:
+&quot;{app}\BlazeImageSystem.exe&quot;; Tasks: desktopicon</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>&nbsp;</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>[Tasks]</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>Name:
+&quot;desktopicon&quot;; Description: &quot;Create a desktop icon&quot;; Flags:
+unchecked</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>&nbsp;</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>[Run]</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>Filename:
+&quot;{app}\BlazeImageSystem.exe&quot;; Description: &quot;Launch Blaze Image
+System&quot;; Flags: nowait postinstall skipifsilent</span></p>
+
+<ol start=5 type=1>
+ <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>Press
+     <b>Build &#8594; Compile</b> at the top.</span></li>
+</ol>
+
+<p class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>You
+will get:</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-family:"Times New Roman",serif'>Code</span></p>
+
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+style='font-size:10.0pt;font-family:"Courier New"'>C:\BlazeImageSystem\BlazeApp\Output\BlazeInstaller.exe</span></p>
+
+<p class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>Now
+you can:</span></p>
+
+<ul type=disc>
+ <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>Double&#8209;click
+     </span><span style='font-size:10.0pt;font-family:"Courier New"'>BlazeInstaller.exe</span><span
+     style='font-family:"Times New Roman",serif'>,</span></li>
+ <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>Install
+     Blaze like a normal program,</span></li>
+ <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>Have
+     it show up in the Start Menu and (optionally) desktop.</span></li>
+</ul>
+
+<b><span style='font-size:18.0pt;line-height:115%;font-family:"Times New Roman",serif'><br
+clear=all style='page-break-before:always'>
+</span></b>
+
+<p class=MsoNormal><b><span style='font-size:18.0pt;line-height:115%;
+font-family:"Times New Roman",serif'>&nbsp;</span></b></p>
+
+<p class=MsoNormal style='line-height:normal'><b><span style='font-size:18.0pt;
+font-family:"Times New Roman",serif'>5. References and useful links</span></b></p>
+
+<p class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>These
+are sites you can check to understand more about the tools and ideas used in
+Blaze.</span></p>
+
+<ul type=disc>
+ <li class=MsoNormal style='line-height:normal'><b><span style='font-family:
+     "Times New Roman",serif'>ComfyUI (official GitHub)</span></b><span
+     style='font-family:"Times New Roman",serif'> – “The most powerful and
+     modular diffusion model GUI, API and backend with a graph/nodes
+     interface,” with Windows desktop and portable packages
+     https://github.com/comfyanonymous/ComfyUI</span></li>
+ <li class=MsoNormal style='line-height:normal'><b><span style='font-family:
+     "Times New Roman",serif'>SDXL in ComfyUI (complete guide)</span></b><span
+     style='font-family:"Times New Roman",serif'> – Explains how to install
+     SDXL base, VAE, CLIP, and refiner, and where to put them in ComfyUI’s
+     folders
+     https://www.promptzone.com/jaroslav/how-to-install-and-run-sdxl-models-in-comfyui-a-complete-guide-2nk2</span></li>
+ <li class=MsoNormal style='line-height:normal'><b><span style='font-family:
+     "Times New Roman",serif'>ComfyUI setup and SDXL introduction</span></b><span
+     style='font-family:"Times New Roman",serif'> – Another walkthrough for
+     ComfyUI and SDXL configuration
+     https://diffusedalice.com/articles/comfyui-setup</span></li>
+ <li class=MsoNormal style='line-height:normal'><b><span style='font-family:
+     "Times New Roman",serif'>Python for Windows</span></b><span
+     style='font-family:"Times New Roman",serif'> – Official downloads
+     https://www.python.org/downloads/windows/</span></li>
+ <li class=MsoNormal style='line-height:normal'><b><span style='font-family:
+     "Times New Roman",serif'>Visual Studio Code</span></b><span
+     style='font-family:"Times New Roman",serif'> – Official editor downloads
+     https://code.visualstudio.com/</span></li>
+ <li class=MsoNormal style='line-height:normal'><b><span style='font-family:
+     "Times New Roman",serif'>Git for Windows</span></b><span style='font-family:
+     "Times New Roman",serif'> – Optional but useful for code management
+     https://git-scm.com/download/win</span></li>
+ <li class=MsoNormal style='line-height:normal'><b><span style='font-family:
+     "Times New Roman",serif'>Inno Setup</span></b><span style='font-family:
+     "Times New Roman",serif'> – Windows installer builder
+     https://jrsoftware.org/isinfo.php</span></li>
+</ul>
+
+<p class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>You
+now have a <b>complete, beginner&#8209;friendly document</b> for building <b>Blaze
+Image System</b> on Windows, with:</span></p>
+
+<ul type=disc>
+ <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>Environment
+     setup</span></li>
+ <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>Clear
+     explanations</span></li>
+ <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>All
+     code grouped in one place</span></li>
+ <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>Paths
+     and filenames given explicitly</span></li>
+ <li class=MsoNormal style='line-height:normal'><span style='font-family:"Times New Roman",serif'>An
+     installer that makes Blaze easy to install on any Windows machine.</span></li>
+</ul>
+
+<p class=MsoNormal>&nbsp;</p>
+
+</div>
+
+</body>
+
+</html>
